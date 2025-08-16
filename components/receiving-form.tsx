@@ -51,9 +51,9 @@ interface ReceivingRecord {
 }
 
 // --- CONSTANTS (No changes to logic) ---
-const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyxMI4_UArDut9LE6eDG4OMIH1WLaqh83VkD04oy7OMOyoT9SFPoo-r1oyRA_XLDCrqNw/exec";
+const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbymYfH05XVm0bCP6i39TTNODrFnxu3vEo3Wr8WasFwAziTV5ZrGzgNuk5bc6gDWuVNSFg/exec";
 const GOOGLE_DRIVE_FOLDER_ID = "196wSZ1T7O8LxJkBboajc5hUBxHvUzHkQ";
-const PUBLIC_SHEET_ID_MASTER = "1GM8pDPIwlo0JP21PcJAicPwC-Rik5--b-RvPHgdKa6U";
+const PUBLIC_SHEET_ID_MASTER = "1fPpGY61IuHifSrSMc2ieu8sb_xdGGVQly1INahzxgI4";
 const PUBLIC_SHEET_MASTER_NAME = "Master";
 const RECEIVING_DATA_SHEET_NAME = "Reciving";
 const VENDOR_COLUMN_INDEX_IN_MASTER_SHEET = 5;

@@ -42,9 +42,9 @@ interface FormViewProps {
 
 // --- Constants ---
 const APP_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbyxMI4_UArDut9LE6eDG4OMIH1WLaqh83VkD04oy7OMOyoT9SFPoo-r1oyRA_XLDCrqNw/exec"
-const GOOGLE_DRIVE_FOLDER_ID = "1WF_pwodzxs_2ODUpj5kI1YMyAcmCnPex"
-const PUBLIC_SHEET_ID = "1GM8pDPIwlo0JP21PcJAicPwC-Rik5--b-RvPHgdKa6U"
+  "https://script.google.com/macros/s/AKfycbymYfH05XVm0bCP6i39TTNODrFnxu3vEo3Wr8WasFwAziTV5ZrGzgNuk5bc6gDWuVNSFg/exec"
+const GOOGLE_DRIVE_FOLDER_ID = "1lPkeZVjsz6iplHK_5FfEv6WMlQ5NhPSX"
+const PUBLIC_SHEET_ID = "1fPpGY61IuHifSrSMc2ieu8sb_xdGGVQly1INahzxgI4"
 const PUBLIC_SHEET_MASTER_NAME = "Master"
 
 // --- Column INDICES in the "Master" sheet for adding new values ---
